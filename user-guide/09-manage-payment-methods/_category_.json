@@ -1,0 +1,5 @@
+{
+  "label": "Manage payment methods",
+  "position": 9,
+  "link": { "type": "doc", "id": "manage-payment-methods/index" }
+}

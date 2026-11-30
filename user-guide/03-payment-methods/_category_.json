@@ -1,0 +1,5 @@
+{
+  "label": "Payment methods",
+  "position": 3,
+  "link": { "type": "doc", "id": "payment-methods/index" }
+}

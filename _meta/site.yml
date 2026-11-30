@@ -1,0 +1,10 @@
+site_name: "Quillfern Pay user guide (Sample)"
+base_url: "https://help.quillfernpay.example"
+language: "en"
+sitemap: true
+robots: "index, follow"
+canonical_urls: true
+default_schema: "WebPage"
+title_pattern: "{page_title} | Quillfern Pay help"
+description_length: "150-160 characters"
+headings: "Question or task phrasing for how-to pages, with an answer in the first paragraph"

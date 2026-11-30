@@ -1,0 +1,5 @@
+{
+  "label": "Send money",
+  "position": 6,
+  "link": { "type": "doc", "id": "send-money/index" }
+}

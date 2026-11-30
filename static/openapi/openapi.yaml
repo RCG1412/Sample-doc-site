@@ -1,0 +1,384 @@
+openapi: 3.0.3
+info:
+  title: Quillfern Pay API
+  version: "1.0.0"
+  description: Sample API specification for the fictional Quillfern Pay product.
+servers:
+  - url: https://sandbox.api.quillfernpay.example/v1
+    description: Sandbox
+  - url: https://api.quillfernpay.example/v1
+    description: Production
+security:
+  - bearerAuth: []
+paths:
+  /oauth/token:
+    post:
+      summary: Request an access token
+      operationId: createToken
+      security: []
+      requestBody:
+        content:
+          application/x-www-form-urlencoded:
+            schema:
+              type: object
+              required: [grant_type]
+              properties:
+                grant_type: {type: string, enum: [client_credentials]}
+                scope: {type: string, example: "payments.write payments.read"}
+      responses:
+        "200":
+          description: Access token issued
+          content:
+            application/json:
+              schema: {$ref: "#/components/schemas/Token"}
+  /payments:
+    get:
+      summary: List payments
+      operationId: listPayments
+      tags: [Payments]
+      parameters:
+        - {name: limit, in: query, schema: {type: integer, default: 50, maximum: 100}}
+        - {name: starting_after, in: query, schema: {type: string}}
+        - {name: status, in: query, schema: {$ref: "#/components/schemas/PaymentStatus"}}
+        - {name: source_type, in: query, schema: {type: string, enum: [wallet, card, upi]}}
+        - {name: created_after, in: query, schema: {type: string, format: date-time}}
+        - {name: created_before, in: query, schema: {type: string, format: date-time}}
+      responses:
+        "200":
+          description: A page of payments
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  data: {type: array, items: {$ref: "#/components/schemas/Payment"}}
+                  has_more: {type: boolean}
+                  next_cursor: {type: string}
+    post:
+      summary: Create a payment
+      operationId: createPayment
+      tags: [Payments]
+      parameters:
+        - $ref: "#/components/parameters/IdempotencyKey"
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: {$ref: "#/components/schemas/CreatePayment"}
+      responses:
+        "201":
+          description: Payment created and succeeded
+          content:
+            application/json:
+              schema: {$ref: "#/components/schemas/Payment"}
+        "202":
+          description: Payment accepted, customer action required
+          content:
+            application/json:
+              schema: {$ref: "#/components/schemas/Payment"}
+        "402": {$ref: "#/components/responses/PaymentDeclined"}
+        "409": {$ref: "#/components/responses/Conflict"}
+        "422": {$ref: "#/components/responses/Unprocessable"}
+  /payments/{payment_id}:
+    get:
+      summary: Retrieve a payment
+      operationId: getPayment
+      tags: [Payments]
+      parameters:
+        - {name: payment_id, in: path, required: true, schema: {type: string, example: pay_7Qd82kLx}}
+      responses:
+        "200":
+          description: The payment
+          content:
+            application/json:
+              schema: {$ref: "#/components/schemas/Payment"}
+        "404": {$ref: "#/components/responses/NotFound"}
+  /payments/{payment_id}/cancel:
+    post:
+      summary: Cancel a payment that requires action
+      operationId: cancelPayment
+      tags: [Payments]
+      parameters:
+        - {name: payment_id, in: path, required: true, schema: {type: string}}
+      responses:
+        "200":
+          description: Payment canceled
+          content:
+            application/json:
+              schema: {$ref: "#/components/schemas/Payment"}
+        "409": {$ref: "#/components/responses/Conflict"}
+  /payments/{payment_id}/refunds:
+    post:
+      summary: Refund all or part of a payment
+      operationId: refundPayment
+      tags: [Payments]
+      parameters:
+        - {name: payment_id, in: path, required: true, schema: {type: string}}
+        - $ref: "#/components/parameters/IdempotencyKey"
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                amount: {type: integer, description: Omit to refund the full remaining amount}
+                reason: {type: string, enum: [customer_request, duplicate, other]}
+                metadata: {type: object, additionalProperties: {type: string}}
+      responses:
+        "201":
+          description: Refund created
+          content:
+            application/json:
+              schema: {$ref: "#/components/schemas/Refund"}
+  /qr-codes:
+    post:
+      summary: Create a static or dynamic QR code
+      operationId: createQrCode
+      tags: [QR codes]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: {$ref: "#/components/schemas/CreateQrCode"}
+      responses:
+        "201":
+          description: QR code created
+          content:
+            application/json:
+              schema: {$ref: "#/components/schemas/QrCode"}
+  /qr-codes/{qr_id}/deactivate:
+    post:
+      summary: Stop a QR code from accepting new payments
+      operationId: deactivateQrCode
+      tags: [QR codes]
+      parameters:
+        - {name: qr_id, in: path, required: true, schema: {type: string}}
+      responses:
+        "200":
+          description: QR code deactivated
+  /billers:
+    get:
+      summary: List billers for a category
+      operationId: listBillers
+      tags: [Bills]
+      parameters:
+        - {name: category, in: query, required: true, schema: {type: string, enum: [electricity, gas]}}
+      responses:
+        "200":
+          description: Billers
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  data: {type: array, items: {$ref: "#/components/schemas/Biller"}}
+  /bills/lookup:
+    post:
+      summary: Look up the amount due on a bill
+      operationId: lookupBill
+      tags: [Bills]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [biller_id, consumer_number]
+              properties:
+                biller_id: {type: string}
+                consumer_number: {type: string}
+      responses:
+        "200":
+          description: Bill details, valid for 24 hours
+          content:
+            application/json:
+              schema: {$ref: "#/components/schemas/Bill"}
+  /bills/{bill_id}/payments:
+    post:
+      summary: Pay a bill returned by a lookup
+      operationId: payBill
+      tags: [Bills]
+      parameters:
+        - {name: bill_id, in: path, required: true, schema: {type: string}}
+        - $ref: "#/components/parameters/IdempotencyKey"
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [amount, source]
+              properties:
+                amount: {type: integer}
+                source: {$ref: "#/components/schemas/PaymentSource"}
+      responses:
+        "201":
+          description: Bill payment created
+          content:
+            application/json:
+              schema: {$ref: "#/components/schemas/Payment"}
+  /cards:
+    post:
+      summary: Tokenize a card
+      operationId: createCardToken
+      tags: [Payment methods]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              description: Card details are collected in hosted fields, not sent to your server.
+      responses:
+        "201":
+          description: Card token created
+          content:
+            application/json:
+              schema: {$ref: "#/components/schemas/CardToken"}
+  /upi/ids/{upi_id}/verify:
+    get:
+      summary: Verify that a UPI ID is active
+      operationId: verifyUpiId
+      tags: [Payment methods]
+      parameters:
+        - {name: upi_id, in: path, required: true, schema: {type: string, example: "testpayer@quillfern-test"}}
+      responses:
+        "200":
+          description: UPI ID is active
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  account_holder_name: {type: string}
+        "404": {$ref: "#/components/responses/NotFound"}
+components:
+  securitySchemes:
+    bearerAuth:
+      type: http
+      scheme: bearer
+  parameters:
+    IdempotencyKey:
+      name: Idempotency-Key
+      in: header
+      required: true
+      schema: {type: string, format: uuid}
+      description: Unique value for each logical operation. Stored for 24 hours.
+  responses:
+    NotFound:
+      description: Object not found or belongs to another account
+    Conflict:
+      description: Idempotency key reused with a different body, or the status doesn't allow the action
+    Unprocessable:
+      description: The request is valid, but a business rule blocks it
+    PaymentDeclined:
+      description: The payer's method was declined
+  schemas:
+    Token:
+      type: object
+      properties:
+        access_token: {type: string}
+        token_type: {type: string, example: Bearer}
+        expires_in: {type: integer, example: 3600}
+        scope: {type: string}
+    PaymentStatus:
+      type: string
+      enum: [requires_action, processing, succeeded, failed, canceled, refunded, partially_refunded]
+    PaymentSource:
+      type: object
+      required: [type]
+      properties:
+        type: {type: string, enum: [wallet, card, upi]}
+        wallet_id: {type: string}
+        card_token: {type: string}
+        upi_id: {type: string}
+    CreatePayment:
+      type: object
+      required: [amount, currency, source]
+      properties:
+        amount: {type: integer, minimum: 1, description: Smallest currency unit}
+        currency: {type: string, example: USD}
+        source: {$ref: "#/components/schemas/PaymentSource"}
+        description: {type: string, maxLength: 255}
+        metadata: {type: object, additionalProperties: {type: string}, maxProperties: 20}
+    Payment:
+      type: object
+      properties:
+        id: {type: string, example: pay_7Qd82kLx}
+        object: {type: string, example: payment}
+        status: {$ref: "#/components/schemas/PaymentStatus"}
+        amount: {type: integer}
+        currency: {type: string}
+        source_type: {type: string}
+        description: {type: string}
+        metadata: {type: object, additionalProperties: {type: string}}
+        created_at: {type: string, format: date-time}
+        receipt_url: {type: string, format: uri}
+        next_action:
+          type: object
+          properties:
+            url: {type: string, format: uri}
+    Refund:
+      type: object
+      properties:
+        id: {type: string, example: ref_4Hk12aQe}
+        payment_id: {type: string}
+        amount: {type: integer}
+        status: {type: string}
+        created_at: {type: string, format: date-time}
+    CreateQrCode:
+      type: object
+      required: [type]
+      properties:
+        type: {type: string, enum: [static, dynamic]}
+        amount: {type: integer, description: Required for dynamic codes}
+        currency: {type: string, description: Required for dynamic codes}
+        payment_methods:
+          type: array
+          items: {type: string, enum: [wallet, upi]}
+        expires_in: {type: integer, maximum: 3600, default: 900}
+        metadata: {type: object, additionalProperties: {type: string}}
+    QrCode:
+      type: object
+      properties:
+        id: {type: string, example: qr_3Ht91mPa}
+        object: {type: string, example: qr_code}
+        type: {type: string, enum: [static, dynamic]}
+        amount: {type: integer}
+        currency: {type: string}
+        status: {type: string, enum: [active, inactive, expired]}
+        qr_payload: {type: string}
+        image_url: {type: string, format: uri}
+        expires_at: {type: string, format: date-time}
+    Biller:
+      type: object
+      properties:
+        id: {type: string}
+        name: {type: string}
+        category: {type: string, enum: [electricity, gas]}
+    Bill:
+      type: object
+      properties:
+        bill_id: {type: string}
+        amount_due: {type: integer}
+        due_date: {type: string, format: date}
+        billing_period: {type: string}
+        customer_name: {type: string}
+    CardToken:
+      type: object
+      properties:
+        card_token: {type: string}
+        brand: {type: string}
+        last4: {type: string, example: "0001"}
+        expiry_month: {type: integer}
+        expiry_year: {type: integer}
+    Error:
+      type: object
+      properties:
+        error:
+          type: object
+          properties:
+            type: {type: string}
+            code: {type: string}
+            message: {type: string}
+            request_id: {type: string}

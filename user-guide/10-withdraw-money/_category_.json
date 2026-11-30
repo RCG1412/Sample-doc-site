@@ -1,0 +1,5 @@
+{
+  "label": "Withdraw money",
+  "position": 10,
+  "link": { "type": "doc", "id": "withdraw-money/index" }
+}

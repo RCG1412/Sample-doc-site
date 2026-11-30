@@ -1,0 +1,5 @@
+{
+  "label": "Pay with QR code",
+  "position": 5,
+  "link": { "type": "doc", "id": "pay-with-qr-code/index" }
+}

@@ -1,0 +1,5 @@
+{
+  "label": "Get help",
+  "position": 15,
+  "link": { "type": "doc", "id": "get-help/index" }
+}

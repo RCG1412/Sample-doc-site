@@ -1,0 +1,5 @@
+{
+  "label": "Bills",
+  "position": 3,
+  "link": { "type": "doc", "id": "api-reference/bills/index" }
+}

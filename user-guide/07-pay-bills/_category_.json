@@ -1,0 +1,5 @@
+{
+  "label": "Pay bills",
+  "position": 7,
+  "link": { "type": "doc", "id": "pay-bills/index" }
+}

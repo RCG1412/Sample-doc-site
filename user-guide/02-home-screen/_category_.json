@@ -1,0 +1,5 @@
+{
+  "label": "Home screen",
+  "position": 2,
+  "link": { "type": "doc", "id": "home-screen/index" }
+}

@@ -1,0 +1,19 @@
+# Quillfern Pay user guide (Sample)
+
+> Quillfern Pay is a fictional mobile payment app. This guide explains how to set up an account, pay with QR codes, send money, pay electricity and gas bills, manage payment methods, and fix common problems.
+
+## Get started
+- [Get started with Quillfern Pay](01-get-started/index.md): Create your account, verify your identity, register a card, link a bank account, and set up UPI.
+
+## Pay and send
+- [How to pay with a QR code in Quillfern Pay](05-pay-with-qr-code/index.md): Pay a merchant by scanning a QR code from your wallet or bank account.
+- [How to send money with Quillfern Pay](06-send-money/index.md): Send money to a contact or UPI ID.
+- [How to pay electricity and gas bills in Quillfern Pay](07-pay-bills/index.md): Add a biller once, then pay each bill from the Bills screen.
+
+## Account and settings
+- [Manage wallets, cards, and bank accounts in Quillfern Pay](09-manage-payment-methods/index.md)
+- [Quillfern Pay settings: security, UPI, and notifications](13-settings/index.md)
+
+## Help
+- [Quillfern Pay troubleshooting: common problems and fixes](14-troubleshooting/index.md)
+- [How to contact Quillfern Pay support](15-get-help/index.md)

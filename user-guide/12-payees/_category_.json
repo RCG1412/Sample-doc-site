@@ -1,0 +1,5 @@
+{
+  "label": "Payees",
+  "position": 12,
+  "link": { "type": "doc", "id": "payees/index" }
+}

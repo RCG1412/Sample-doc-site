@@ -1,0 +1,5 @@
+.hero { max-width: 1100px; margin: 0 auto; padding: 3rem 1.5rem; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 1.5rem; margin-top: 2rem; }
+.card { border: 1px solid var(--ifm-color-emphasis-300); border-radius: 12px; padding: 1.5rem; }
+.card h2 a { text-decoration: none; }
+.card ul { padding-left: 1.1rem; columns: 2; }

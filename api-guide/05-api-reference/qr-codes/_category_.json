@@ -1,0 +1,5 @@
+{
+  "label": "QR codes",
+  "position": 2,
+  "link": { "type": "doc", "id": "api-reference/qr-codes/index" }
+}

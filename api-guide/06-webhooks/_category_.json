@@ -1,0 +1,5 @@
+{
+  "label": "Webhooks",
+  "position": 6,
+  "link": { "type": "doc", "id": "webhooks/index" }
+}
