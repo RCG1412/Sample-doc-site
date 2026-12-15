@@ -1,12 +1,12 @@
 openapi: 3.0.3
 info:
-  title: Quillfern Pay API
+  title: xyz Pay API
   version: "1.0.0"
-  description: Sample API specification for the fictional Quillfern Pay product.
+  description: Sample API specification for the fictional xyz Pay product.
 servers:
-  - url: https://sandbox.api.quillfernpay.example/v1
+  - url: https://sandbox.api.xyzpay.example/v1
     description: Sandbox
-  - url: https://api.quillfernpay.example/v1
+  - url: https://api.xyzpay.example/v1
     description: Production
 security:
   - bearerAuth: []
@@ -241,7 +241,7 @@ paths:
       operationId: verifyUpiId
       tags: [Payment methods]
       parameters:
-        - {name: upi_id, in: path, required: true, schema: {type: string, example: "testpayer@quillfern-test"}}
+        - {name: upi_id, in: path, required: true, schema: {type: string, example: "testpayer@xyz-test"}}
       responses:
         "200":
           description: UPI ID is active

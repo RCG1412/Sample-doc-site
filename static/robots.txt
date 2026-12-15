@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://help.quillfernpay.example/sitemap.xml
+Sitemap: https://help.xyzpay.example/sitemap.xml
