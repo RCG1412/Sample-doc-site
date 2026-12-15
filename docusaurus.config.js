@@ -37,7 +37,7 @@ const config = {
       "@docusaurus/plugin-content-docs",
       {
         id: "api-guide",
-        path: "api-guide",
+        path: "docs/api-guide",
         routeBasePath: "api-guide",
         sidebarPath: "./sidebars-api.js",
         editUrl: `${REPO_URL}/edit/main/`,
@@ -50,7 +50,7 @@ const config = {
       "classic",
       {
         docs: {
-          path: "user-guide",
+          path: "docs/user-guide",
           routeBasePath: "user-guide",
           sidebarPath: "./sidebars.js",
           editUrl: `${REPO_URL}/edit/main/`,

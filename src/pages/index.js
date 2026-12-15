@@ -48,11 +48,11 @@ const categories = [
 export default function Home() {
   return (
     <Layout
-      title="Quillfern Pay documentation"
-      description="User guide and API guide for Quillfern Pay: pay, send money, pay bills, and integrate payments."
+      title="xyz Pay documentation"
+      description="User guide and API guide for xyz Pay: pay, send money, pay bills, and integrate payments."
     >
       <main className={styles.hero}>
-        <h1>Quillfern Pay documentation</h1>
+        <h1>xyz Pay documentation</h1>
         <p>Choose a guide to get started.</p>
         <div className={styles.cards}>
           {categories.map((c) => (

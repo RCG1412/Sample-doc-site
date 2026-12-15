@@ -1,10 +1,10 @@
 ---
-description: SEO and AEO rules for Quillfern Pay docs
+description: SEO and AEO rules for xyz Pay docs
 globs: docs/**/*.md
 alwaysApply: false
 ---
 
-- Titles: "How to..." for tasks, under 60 characters, include "Quillfern Pay".
+- Titles: "How to..." for tasks, under 60 characters, include "xyz Pay".
 - Description: 150 to 160 characters, in the front matter.
 - Start every page with a "Quick answer" section that answers in one or two sentences.
 - Use question or task headings.
