@@ -1,11 +1,10 @@
 ---
-title: "How to pay with a QR code in Quillfern Pay"
-description: "Pay a merchant by scanning a QR code with Quillfern Pay. Pay from your wallet or, where UPI is supported, from your bank account."
+title: "How to pay with a QR code in xyz Pay"
+description: "Pay a merchant by scanning a QR code with xyz Pay. Pay from your wallet or, where UPI is supported, from your bank account."
 schema: HowTo
 ---
 
-# How to pay with a QR code in Quillfern Pay
+# How to pay with a QR code in xyz Pay
 
-## Quick answer
 
-Pay a merchant by scanning a QR code with Quillfern Pay. Pay from your wallet or, where UPI is supported, from your bank account.
+Pay a merchant by scanning a QR code with xyz Pay. Pay from your wallet or, where UPI is supported, from your bank account.

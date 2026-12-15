@@ -1,11 +1,9 @@
 ---
-title: "How to change your Quillfern Pay passcode"
-description: "Change your four-digit Quillfern Pay passcode from Settings. Enter your current passcode first, then enter and confirm the new one."
+title: "How to change your xyz Pay passcode"
+description: "Change your four-digit xyz Pay passcode from Settings. Enter your current passcode first, then enter and confirm the new one."
 schema: HowTo
 ---
 
-# How to change your Quillfern Pay passcode
+# How to change your xyz Pay passcode
 
-## Quick answer
-
-Change your four-digit Quillfern Pay passcode from Settings. Enter your current passcode first, then enter and confirm the new one.
+Change your four-digit xyz Pay passcode from Settings. Enter your current passcode first, then enter and confirm the new one.

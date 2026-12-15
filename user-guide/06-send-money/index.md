@@ -1,11 +1,9 @@
 ---
-title: "How to send money with Quillfern Pay"
-description: "Send money to a contact or a UPI ID with Quillfern Pay. Choose a payment method, check the recipient, and confirm the payment."
+title: "How to send money with xyz Pay"
+description: "Send money to a contact or a UPI ID with xyz Pay. Choose a payment method, check the recipient, and confirm the payment."
 schema: HowTo
 ---
 
-# How to send money with Quillfern Pay
+# How to send money with xyz Pay
 
-## Quick answer
-
-Send money to a contact or a UPI ID with Quillfern Pay. Choose a payment method, check the recipient, and confirm the payment.
+Send money to a contact or a UPI ID with xyz Pay. Choose a payment method, check the recipient, and confirm the payment.

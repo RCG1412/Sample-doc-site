@@ -1,12 +1,10 @@
 ---
-title: "Quillfern Pay API payment methods by capability"
+title: "xyz Pay API payment methods by capability"
 description: "Wallet, UPI, and card availability for payments, QR codes, and bills. UPI depends on region; the API returns an error for unavailable methods."
 schema: FAQPage
 ---
 
-# Quillfern Pay API payment methods by capability
-
-## Quick answer
+# xyz Pay API payment methods by capability
 
 Wallet, UPI, and card availability for payments, QR codes, and bills. UPI depends on region; the API returns an error for unavailable methods.
 

@@ -1,14 +1,12 @@
 ---
-title: "How to add money to your Quillfern Pay wallet"
-description: "Add money to your Quillfern Pay wallet from a card or linked bank account. Card funds appear immediately, and bank funds usually arrive within one to three business days."
+title: "How to add money to your xyz Pay wallet"
+description: "Add money to your xyz Pay wallet from a card or linked bank account. Card funds appear immediately, and bank funds usually arrive within one to three business days."
 schema: HowTo
 ---
 
-# How to add money to your Quillfern Pay wallet
+# How to add money to your xyz Pay wallet
 
-## Quick answer
-
-Add money to your Quillfern Pay wallet from a card or linked bank account. Card funds appear immediately, and bank funds usually arrive within one to three business days.
+Add money to your xyz Pay wallet from a card or linked bank account. Card funds appear immediately, and bank funds usually arrive within one to three business days.
 
 ## Frequently asked questions
 

@@ -1,12 +1,10 @@
 ---
-title: "How to look up a bill with the Quillfern Pay API"
+title: "How to look up a bill with the xyz Pay API"
 description: "Send POST /v1/bills/lookup with a biller ID and consumer number to get the amount due. Bills are valid for 24 hours."
 schema: HowTo
 ---
 
-# How to look up a bill with the Quillfern Pay API
-
-## Quick answer
+# How to look up a bill with the xyz Pay API
 
 Send POST /v1/bills/lookup with a biller ID and consumer number to get the amount due. Bills are valid for 24 hours.
 
@@ -27,8 +25,8 @@ Retrieves the amount due for a customer's account with a biller.
 
 Show the customer the name and amount before you collect payment. Bills are valid for 24 hours. Look up the bill again after that.
 
-## Frequently asked questions
+# Frequently asked questions
 
-### What if the amount due changes after lookup?
+## What if the amount due changes after lookup?
 
 Look up the bill again. A payment with an amount that doesn't match the current `amount_due` is rejected unless the biller accepts partial payments.

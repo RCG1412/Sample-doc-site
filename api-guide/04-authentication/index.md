@@ -1,14 +1,12 @@
 ---
-title: "How to authenticate with the Quillfern Pay API"
-description: "The Quillfern Pay API uses OAuth 2.0 client credentials. Exchange your client ID and secret for an access token, then send it as a Bearer token."
+title: "How to authenticate with the xyz Pay API"
+description: "The xyz Pay API uses OAuth 2.0 client credentials. Exchange your client ID and secret for an access token, then send it as a Bearer token."
 schema: HowTo
 ---
 
-# How to authenticate with the Quillfern Pay API
+# How to authenticate with the xyz Pay API
 
-## Quick answer
-
-The Quillfern Pay API uses OAuth 2.0 client credentials. Exchange your client ID and secret for an access token, then send it as a Bearer token.
+The xyz Pay API uses OAuth 2.0 client credentials. Exchange your client ID and secret for an access token, then send it as a Bearer token.
 
 The API uses OAuth 2.0 with the client credentials grant. Your server exchanges its client ID and secret for a short-lived access token, then sends that token with each request.
 

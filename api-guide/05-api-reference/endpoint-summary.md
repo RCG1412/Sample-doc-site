@@ -1,16 +1,14 @@
 ---
-title: "Quillfern Pay API endpoint summary"
-description: "A table of all 13 Quillfern Pay API endpoints with method, path, purpose, and required scope."
+title: "xyz Pay API endpoint summary"
+description: "A table of all 13 xyz Pay API endpoints with method, path, purpose, and required scope."
 schema: WebPage
 ---
 
-# Quillfern Pay API endpoint summary
+# xyz Pay API endpoint summary
 
-## Quick answer
+A table of all 13 xyz Pay API endpoints with method, path, purpose, and required scope.
 
-A table of all 13 Quillfern Pay API endpoints with method, path, purpose, and required scope.
-
-All paths are relative to the base URL for your environment: `https://sandbox.api.quillfernpay.example/v1` for the sandbox, or `https://api.quillfernpay.example/v1` for production.
+All paths are relative to the base URL for your environment: `https://sandbox.api.xyzpay.example/v1` for the sandbox, or `https://api.xyzpay.example/v1` for production.
 
 | Method | Path | Purpose | Scope |
 |---|---|---|---|

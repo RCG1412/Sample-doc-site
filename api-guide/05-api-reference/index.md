@@ -1,14 +1,12 @@
 ---
-title: "Quillfern Pay API reference"
-description: "The Quillfern Pay API reference covers conventions, pagination, rate limits, errors, and every endpoint for payments, QR codes, bills, and payment methods."
+title: "xyz Pay API reference"
+description: "The xyz Pay API reference covers conventions, pagination, rate limits, errors, and every endpoint for payments, QR codes, bills, and payment methods."
 schema: CollectionPage
 ---
 
-# Quillfern Pay API reference
+# xyz Pay API reference
 
-## Quick answer
-
-The Quillfern Pay API reference covers conventions, pagination, rate limits, errors, and every endpoint for payments, QR codes, bills, and payment methods.
+The xyz Pay API reference covers conventions, pagination, rate limits, errors, and every endpoint for payments, QR codes, bills, and payment methods.
 
 Start with conventions, errors, and the endpoint summary. Then open the endpoint group you need.
 

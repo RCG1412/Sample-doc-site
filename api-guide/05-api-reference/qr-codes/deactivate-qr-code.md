@@ -1,12 +1,10 @@
 ---
-title: "How to deactivate a QR code in the Quillfern Pay API"
+title: "How to deactivate a QR code in the xyz Pay API"
 description: "Send POST /v1/qr-codes/{qr_id}/deactivate to stop a QR code from accepting new payments. Payments in progress continue."
 schema: HowTo
 ---
 
-# How to deactivate a QR code in the Quillfern Pay API
-
-## Quick answer
+# How to deactivate a QR code in the xyz Pay API
 
 Send POST /v1/qr-codes/{qr_id}/deactivate to stop a QR code from accepting new payments. Payments in progress continue.
 
@@ -16,8 +14,8 @@ Stops a QR code from accepting new payments.
 
 Payments already in progress continue. The response is `200 OK`.
 
-## Frequently asked questions
+# Frequently asked questions
 
-### Does deactivating a code refund anything?
+## Does deactivating a code refund anything?
 
 No. Deactivation only stops new payments. Refund completed payments separately.

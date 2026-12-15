@@ -1,12 +1,10 @@
 ---
-title: "Quillfern Pay API errors and status codes"
+title: "xyz Pay API errors and status codes"
 description: "Errors return a standard HTTP status and a JSON body with a code and message. Retry 429 and 500 with the same idempotency key; don't retry 402 or 422 automatically."
 schema: FAQPage
 ---
 
-# Quillfern Pay API errors and status codes
-
-## Quick answer
+# xyz Pay API errors and status codes
 
 Errors return a standard HTTP status and a JSON body with a code and message. Retry 429 and 500 with the same idempotency key; don't retry 402 or 422 automatically.
 
@@ -31,8 +29,8 @@ Errors use standard HTTP status codes. The response body is a JSON object with a
 
 Always log the `request_id`. Support can use it to trace your request.
 
-## Frequently asked questions
+# Frequently asked questions
 
-### Which errors should I retry?
+## Which errors should I retry?
 
 Retry 429 and 500 errors with the same idempotency key and an increasing delay. Don't retry 402 or 422 errors automatically.

@@ -1,14 +1,12 @@
 ---
-title: "Quillfern Pay API QR code endpoints"
-description: "Create and deactivate static and dynamic QR codes for in-person payments with the Quillfern Pay API."
+title: "xyz Pay API QR code endpoints"
+description: "Create and deactivate static and dynamic QR codes for in-person payments with the xyz Pay API."
 schema: CollectionPage
 ---
 
-# Quillfern Pay API QR code endpoints
+# xyz Pay API QR code endpoints
 
-## Quick answer
-
-Create and deactivate static and dynamic QR codes for in-person payments with the Quillfern Pay API.
+Create and deactivate static and dynamic QR codes for in-person payments with the xyz Pay API.
 
 | Operation | Endpoint | Scope |
 |---|---|---|

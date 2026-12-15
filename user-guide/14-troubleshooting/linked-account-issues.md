@@ -1,14 +1,12 @@
 ---
-title: "Fix a linked bank account that doesn't appear in Quillfern Pay"
-description: "Refresh or relink a bank account that doesn't appear in Quillfern Pay, so you can pay by UPI or withdraw wallet money."
+title: "Fix a linked bank account that doesn't appear in xyz Pay"
+description: "Refresh or relink a bank account that doesn't appear in xyz Pay, so you can pay by UPI or withdraw wallet money."
 schema: FAQPage
 ---
 
-# Fix a linked bank account that doesn't appear in Quillfern Pay
+# Fix a linked bank account that doesn't appear in xyz Pay
 
-## Quick answer
-
-Refresh or relink a bank account that doesn't appear in Quillfern Pay, so you can pay by UPI or withdraw wallet money.
+Refresh or relink a bank account that doesn't appear in xyz Pay, so you can pay by UPI or withdraw wallet money.
 
 ## Frequently asked questions
 

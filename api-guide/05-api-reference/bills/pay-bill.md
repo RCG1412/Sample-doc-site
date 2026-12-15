@@ -1,12 +1,10 @@
 ---
-title: "How to pay a bill with the Quillfern Pay API"
+title: "How to pay a bill with the xyz Pay API"
 description: "Send POST /v1/bills/{bill_id}/payments with an amount and source, plus an Idempotency-Key header. The amount must match amount_due unless the biller accepts partial payments."
 schema: HowTo
 ---
 
-# How to pay a bill with the Quillfern Pay API
-
-## Quick answer
+# How to pay a bill with the xyz Pay API
 
 Send POST /v1/bills/{bill_id}/payments with an amount and source, plus an Idempotency-Key header. The amount must match amount_due unless the biller accepts partial payments.
 
@@ -27,8 +25,8 @@ Pays a bill returned by a lookup.
 
 Bill payments trigger `bill.paid` or `bill.failed` webhooks. See [Event types](../../06-webhooks/event-types.md).
 
-## Frequently asked questions
+# Frequently asked questions
 
-### Can I pay a bill twice by accident?
+## Can I pay a bill twice by accident?
 
-Not if you use the same idempotency key for retries. Quillfern Pay returns the original result instead of creating a second payment.
+Not if you use the same idempotency key for retries. xyz Pay returns the original result instead of creating a second payment.

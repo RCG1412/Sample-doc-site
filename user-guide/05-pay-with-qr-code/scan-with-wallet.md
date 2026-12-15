@@ -1,14 +1,13 @@
 ---
-title: "How to pay a merchant QR code with your Quillfern Pay wallet"
-description: "Scan a merchant QR code and pay from your Quillfern Pay wallet. Enter the amount if the merchant hasn't set one, then confirm with your passcode."
+title: "How to pay a merchant QR code with your xyz Pay wallet"
+description: "Scan a merchant QR code and pay from your xyz Pay wallet. Enter the amount if the merchant hasn't set one, then confirm with your passcode."
 schema: HowTo
 ---
 
-# How to pay a merchant QR code with your Quillfern Pay wallet
+# How to pay a merchant QR code with your xyz Pay wallet
 
-## Quick answer
 
-Scan a merchant QR code and pay from your Quillfern Pay wallet. Enter the amount if the merchant hasn't set one, then confirm with your passcode.
+Scan a merchant QR code and pay from your xyz Pay wallet. Enter the amount if the merchant hasn't set one, then confirm with your passcode.
 
 ## Frequently asked questions
 

@@ -1,11 +1,9 @@
 ---
-title: "How to turn on two-step verification in Quillfern Pay"
-description: "Turn on two-step verification in Quillfern Pay to get a code each time you sign in on a new device, by text message or authenticator app."
+title: "How to turn on two-step verification in xyz Pay"
+description: "Turn on two-step verification in xyz Pay to get a code each time you sign in on a new device, by text message or authenticator app."
 schema: HowTo
 ---
 
-# How to turn on two-step verification in Quillfern Pay
+# How to turn on two-step verification in xyz Pay
 
-## Quick answer
-
-Turn on two-step verification in Quillfern Pay to get a code each time you sign in on a new device, by text message or authenticator app.
+Turn on two-step verification in xyz Pay to get a code each time you sign in on a new device, by text message or authenticator app.

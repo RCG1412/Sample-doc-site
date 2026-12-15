@@ -1,14 +1,12 @@
 ---
-title: "Quillfern Pay API payment method endpoints"
-description: "Tokenize cards and verify UPI IDs with the Quillfern Pay API before you create payments."
+title: "xyz Pay API payment method endpoints"
+description: "Tokenize cards and verify UPI IDs with the xyz Pay API before you create payments."
 schema: CollectionPage
 ---
 
-# Quillfern Pay API payment method endpoints
+# xyz Pay API payment method endpoints
 
-## Quick answer
-
-Tokenize cards and verify UPI IDs with the Quillfern Pay API before you create payments.
+Tokenize cards and verify UPI IDs with the xyz Pay API before you create payments.
 
 | Operation | Endpoint | Scope |
 |---|---|---|

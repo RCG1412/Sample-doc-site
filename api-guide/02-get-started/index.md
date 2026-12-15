@@ -1,18 +1,16 @@
 ---
-title: "How to get started with the Quillfern Pay API"
+title: "How to get started with the xyz Pay API"
 description: "Create a sandbox account, create an API client, request an access token, make a test payment, and set up a webhook endpoint."
 schema: HowTo
 ---
 
-# How to get started with the Quillfern Pay API
-
-## Quick answer
+# How to get started with the xyz Pay API
 
 Create a sandbox account, create an API client, request an access token, make a test payment, and set up a webhook endpoint.
 
 Complete these steps to make your first successful call in the sandbox.
 
-1. Create a sandbox account in the Quillfern Pay Dashboard.
+1. Create a sandbox account in the xyz Pay Dashboard.
 2. Create an API client, and copy the client ID and client secret. Store the secret on your server only. Never place it in a mobile app or a browser.
 3. Request an access token by using the client credentials flow. See [Request an access token](../04-authentication/request-access-token.md).
 4. Create a test payment. See [Create a payment](../05-api-reference/payments/create-payment.md).
@@ -23,7 +21,7 @@ Complete these steps to make your first successful call in the sandbox.
 Send this request from your server:
 
 ```bash
-curl https://sandbox.api.quillfernpay.example/v1/payments \
+curl https://sandbox.api.xyzpay.example/v1/payments \
   -H "Authorization: Bearer $ACCESS_TOKEN" \
   -H "Idempotency-Key: 9b1d6c2e-41f0-4a77-8e0c-2f5a7c1d9e10" \
   -H "Content-Type: application/json" \

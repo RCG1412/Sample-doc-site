@@ -1,10 +1,10 @@
 ---
-title: "How to test the Quillfern Pay API"
+title: "How to test the xyz Pay API"
 description: "Test every payment method, QR code, bill, and error path in the sandbox using the test data and scenarios."
 schema: HowTo
 ---
 
-# How to test the Quillfern Pay API
+# How to test the xyz Pay API
 
 ## Quick answer
 

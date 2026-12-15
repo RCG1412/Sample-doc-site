@@ -1,10 +1,10 @@
 ---
-title: "Quillfern Pay API test scenarios by payment method"
+title: "xyz Pay API test scenarios by payment method"
 description: "End-to-end test cases for wallet, card, UPI, QR code, and bill flows in the sandbox, including the duplicate-payment check."
 schema: HowTo
 ---
 
-# Quillfern Pay API test scenarios by payment method
+# xyz Pay API test scenarios by payment method
 
 ## Quick answer
 

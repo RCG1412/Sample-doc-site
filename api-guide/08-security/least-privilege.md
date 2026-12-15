@@ -1,10 +1,10 @@
 ---
-title: "Least privilege for Quillfern Pay API clients"
+title: "Least privilege for xyz Pay API clients"
 description: "Create a separate API client for each integration and request only the scopes it needs."
 schema: WebPage
 ---
 
-# Least privilege for Quillfern Pay API clients
+# Least privilege for xyz Pay API clients
 
 ## Quick answer
 

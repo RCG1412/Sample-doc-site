@@ -1,11 +1,9 @@
 ---
-title: "How to withdraw money from Quillfern Pay to your bank"
-description: "Withdraw money from your Quillfern Pay wallet to a linked bank account. Standard withdrawals take one to three business days, and instant withdrawal has a fee."
+title: "How to withdraw money from xyz Pay to your bank"
+description: "Withdraw money from your xyz Pay wallet to a linked bank account. Standard withdrawals take one to three business days, and instant withdrawal has a fee."
 schema: HowTo
 ---
 
-# How to withdraw money from Quillfern Pay to your bank
+# How to withdraw money from xyz Pay to your bank
 
-## Quick answer
-
-Withdraw money from your Quillfern Pay wallet to a linked bank account. Standard withdrawals take one to three business days, and instant withdrawal has a fee.
+Withdraw money from your xyz Pay wallet to a linked bank account. Standard withdrawals take one to three business days, and instant withdrawal has a fee.

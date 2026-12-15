@@ -1,11 +1,9 @@
 ---
-title: "How to manage Quillfern Pay notifications"
-description: "Turn Quillfern Pay notifications on or off for payments, requests, bill due dates, and security alerts. Keep security alerts turned on."
+title: "How to manage xyz Pay notifications"
+description: "Turn xyz Pay notifications on or off for payments, requests, bill due dates, and security alerts. Keep security alerts turned on."
 schema: HowTo
 ---
 
-# How to manage Quillfern Pay notifications
+# How to manage xyz Pay notifications
 
-## Quick answer
-
-Turn Quillfern Pay notifications on or off for payments, requests, bill due dates, and security alerts. Keep security alerts turned on.
+Turn xyz Pay notifications on or off for payments, requests, bill due dates, and security alerts. Keep security alerts turned on.

@@ -1,12 +1,10 @@
 ---
-title: "How to list Quillfern Pay payments"
+title: "How to list xyz Pay payments"
 description: "Send GET /v1/payments to list payments, newest first. Filter by status, source type, and creation date."
 schema: HowTo
 ---
 
-# How to list Quillfern Pay payments
-
-## Quick answer
+# How to list xyz Pay payments
 
 Send GET /v1/payments to list payments, newest first. Filter by status, source type, and creation date.
 
@@ -29,8 +27,8 @@ Returns payments, newest first.
 
 The response returns `200 OK` with a `data` array, a `has_more` flag, and a `next_cursor` value. See [Pagination](../pagination.md).
 
-## Frequently asked questions
+# Frequently asked questions
 
-### How do I list only failed payments?
+## How do I list only failed payments?
 
 Set `status=failed` in the query.

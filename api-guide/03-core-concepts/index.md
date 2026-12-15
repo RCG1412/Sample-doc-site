@@ -1,14 +1,12 @@
 ---
-title: "Quillfern Pay API core concepts"
-description: "Environments, payment lifecycle, payment sources, idempotency, and key terms for the Quillfern Pay API."
+title: "xyz Pay API core concepts"
+description: "Environments, payment lifecycle, payment sources, idempotency, and key terms for the xyz Pay API."
 schema: CollectionPage
 ---
 
-# Quillfern Pay API core concepts
+# xyz Pay API core concepts
 
-## Quick answer
-
-Environments, payment lifecycle, payment sources, idempotency, and key terms for the Quillfern Pay API.
+Environments, payment lifecycle, payment sources, idempotency, and key terms for the xyz Pay API.
 
 Read these pages to understand how the API behaves before you build:
 

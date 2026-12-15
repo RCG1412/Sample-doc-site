@@ -1,10 +1,10 @@
 ---
-title: "Quillfern Pay API changelog"
+title: "xyz Pay API changelog"
 description: "The changelog lists every API change by date. Subscribe from the Dashboard to get notified when a change affects your integration."
 schema: WebPage
 ---
 
-# Quillfern Pay API changelog
+# xyz Pay API changelog
 
 ## Quick answer
 

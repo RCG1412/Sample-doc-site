@@ -1,12 +1,10 @@
 ---
-title: "Quillfern Pay API rate limits"
+title: "xyz Pay API rate limits"
 description: "Each client can make 200 requests per second in production and 20 in the sandbox. Exceeding the limit returns 429 with a reset time."
 schema: WebPage
 ---
 
-# Quillfern Pay API rate limits
-
-## Quick answer
+# xyz Pay API rate limits
 
 Each client can make 200 requests per second in production and 20 in the sandbox. Exceeding the limit returns 429 with a reset time.
 

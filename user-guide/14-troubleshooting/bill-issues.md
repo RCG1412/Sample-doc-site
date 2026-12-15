@@ -1,14 +1,12 @@
 ---
-title: "Fix bill payment problems in Quillfern Pay"
-description: "Fix Quillfern Pay bill problems, including a biller that isn't found, a bill amount that doesn't match, and a payment that stays pending."
+title: "Fix bill payment problems in xyz Pay"
+description: "Fix xyz Pay bill problems, including a biller that isn't found, a bill amount that doesn't match, and a payment that stays pending."
 schema: FAQPage
 ---
 
-# Fix bill payment problems in Quillfern Pay
+# Fix bill payment problems in xyz Pay
 
-## Quick answer
-
-Fix Quillfern Pay bill problems, including a biller that isn't found, a bill amount that doesn't match, and a payment that stays pending.
+Fix xyz Pay bill problems, including a biller that isn't found, a bill amount that doesn't match, and a payment that stays pending.
 
 ## Frequently asked questions
 
@@ -18,7 +16,7 @@ Check that you selected the right category, such as Electricity or Gas, and that
 
 ### Why doesn't the bill amount match my bill?
 
-Bills can change after the billing date. Compare the billing period shown in the app with your bill. If the amount still doesn't match, don't pay it. Contact the biller first, and then contact Quillfern Pay support with your bill details.
+Bills can change after the billing date. Compare the billing period shown in the app with your bill. If the amount still doesn't match, don't pay it. Contact the biller first, and then contact xyz Pay support with your bill details.
 
 ### How long does a bill payment take to show as paid?
 

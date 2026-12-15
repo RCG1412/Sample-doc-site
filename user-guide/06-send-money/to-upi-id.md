@@ -1,14 +1,12 @@
 ---
-title: "How to send money to a UPI ID in Quillfern Pay"
-description: "Send money to a UPI ID in Quillfern Pay after you check the account name. Confirm with your UPI PIN, and find the UPI reference number on the receipt."
+title: "How to send money to a UPI ID in xyz Pay"
+description: "Send money to a UPI ID in xyz Pay after you check the account name. Confirm with your UPI PIN, and find the UPI reference number on the receipt."
 schema: HowTo
 ---
 
-# How to send money to a UPI ID in Quillfern Pay
+# How to send money to a UPI ID in xyz Pay
 
-## Quick answer
-
-Send money to a UPI ID in Quillfern Pay after you check the account name. Confirm with your UPI PIN, and find the UPI reference number on the receipt.
+Send money to a UPI ID in xyz Pay after you check the account name. Confirm with your UPI PIN, and find the UPI reference number on the receipt.
 
 ## Frequently asked questions
 

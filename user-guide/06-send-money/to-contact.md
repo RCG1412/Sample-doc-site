@@ -1,11 +1,11 @@
 ---
-title: "How to send money to a contact in Quillfern Pay"
-description: "Send money to a contact in Quillfern Pay from your wallet, card, or UPI. Recipients without an account get an invitation by text message."
+title: "How to send money to a contact in xyz Pay"
+description: "Send money to a contact in xyz Pay from your wallet, card, or UPI. Recipients without an account get an invitation by text message."
 schema: HowTo
 ---
 
-# How to send money to a contact in Quillfern Pay
+# How to send money to a contact in xyz Pay
 
-## Quick answer
 
-Send money to a contact in Quillfern Pay from your wallet, card, or UPI. Recipients without an account get an invitation by text message.
+
+Send money to a contact in xyz Pay from your wallet, card, or UPI. Recipients without an account get an invitation by text message.

@@ -1,14 +1,12 @@
 ---
-title: "Fix a declined or unusable card in Quillfern Pay"
-description: "Fix a declined or unusable card in Quillfern Pay by checking the expiry date, billing address, and bank verification steps."
+title: "Fix a declined or unusable card in xyz Pay"
+description: "Fix a declined or unusable card in xyz Pay by checking the expiry date, billing address, and bank verification steps."
 schema: FAQPage
 ---
 
-# Fix a declined or unusable card in Quillfern Pay
+# Fix a declined or unusable card in xyz Pay
 
-## Quick answer
-
-Fix a declined or unusable card in Quillfern Pay by checking the expiry date, billing address, and bank verification steps.
+Fix a declined or unusable card in xyz Pay by checking the expiry date, billing address, and bank verification steps.
 
 ## Frequently asked questions
 

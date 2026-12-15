@@ -1,10 +1,10 @@
 ---
-title: "Quillfern Pay API versioning and changes"
+title: "xyz Pay API versioning and changes"
 description: "The API version appears in the URL. New optional fields are added without a new version, and removals are announced at least 12 months ahead."
 schema: CollectionPage
 ---
 
-# Quillfern Pay API versioning and changes
+# xyz Pay API versioning and changes
 
 ## Quick answer
 

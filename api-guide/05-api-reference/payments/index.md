@@ -1,14 +1,12 @@
 ---
-title: "Quillfern Pay API payments endpoints"
-description: "Create, retrieve, list, cancel, and refund payments with the Quillfern Pay API."
+title: "xyz Pay API payments endpoints"
+description: "Create, retrieve, list, cancel, and refund payments with the xyz Pay API."
 schema: CollectionPage
 ---
 
-# Quillfern Pay API payments endpoints
+# xyz Pay API payments endpoints
 
-## Quick answer
-
-Create, retrieve, list, cancel, and refund payments with the Quillfern Pay API.
+Create, retrieve, list, cancel, and refund payments with the xyz Pay API.
 
 | Operation | Endpoint | Scope |
 |---|---|---|

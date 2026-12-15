@@ -1,14 +1,12 @@
 ---
-title: "How to pay an electricity or gas bill in Quillfern Pay"
-description: "Fetch an electricity or gas bill in Quillfern Pay, check the amount and due date, and pay with your wallet, UPI, or card. Download a receipt after payment."
+title: "How to pay an electricity or gas bill in xyz Pay"
+description: "Fetch an electricity or gas bill in xyz Pay, check the amount and due date, and pay with your wallet, UPI, or card. Download a receipt after payment."
 schema: HowTo
 ---
 
-# How to pay an electricity or gas bill in Quillfern Pay
+# How to pay an electricity or gas bill in xyz Pay
 
-## Quick answer
-
-Fetch an electricity or gas bill in Quillfern Pay, check the amount and due date, and pay with your wallet, UPI, or card. Download a receipt after payment.
+Fetch an electricity or gas bill in xyz Pay, check the amount and due date, and pay with your wallet, UPI, or card. Download a receipt after payment.
 
 ## Frequently asked questions
 

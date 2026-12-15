@@ -1,12 +1,10 @@
 ---
-title: "How to refund a Quillfern Pay payment"
+title: "How to refund a xyz Pay payment"
 description: "Send POST /v1/payments/{payment_id}/refunds to refund all or part of a succeeded payment. Refund timing depends on the payment source."
 schema: HowTo
 ---
 
-# How to refund a Quillfern Pay payment
-
-## Quick answer
+# How to refund a xyz Pay payment
 
 Send POST /v1/payments/{payment_id}/refunds to refund all or part of a succeeded payment. Refund timing depends on the payment source.
 
@@ -32,8 +30,8 @@ Refunds all or part of a succeeded payment.
 
 `201 Created` with a refund object. The refund's `id` starts with `ref_`.
 
-## Frequently asked questions
+# Frequently asked questions
 
-### Can I refund a payment more than once?
+## Can I refund a payment more than once?
 
 Yes, until the full amount is refunded. Each refund reduces the remaining amount. A refund larger than the remaining amount is rejected with `422`.

@@ -1,12 +1,10 @@
 ---
-title: "How to create a Quillfern Pay API client"
+title: "How to create a xyz Pay API client"
 description: "Create an API client in the Dashboard, copy its client ID and secret, and keep the secret on your server only."
 schema: HowTo
 ---
 
-# How to create a Quillfern Pay API client
-
-## Quick answer
+# How to create a xyz Pay API client
 
 Create an API client in the Dashboard, copy its client ID and secret, and keep the secret on your server only.
 

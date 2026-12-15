@@ -1,12 +1,10 @@
 ---
-title: "How to cancel a Quillfern Pay payment"
+title: "How to cancel a xyz Pay payment"
 description: "Send POST /v1/payments/{payment_id}/cancel to cancel a payment in requires_action status. Refund completed payments instead."
 schema: HowTo
 ---
 
-# How to cancel a Quillfern Pay payment
-
-## Quick answer
+# How to cancel a xyz Pay payment
 
 Send POST /v1/payments/{payment_id}/cancel to cancel a payment in requires_action status. Refund completed payments instead.
 

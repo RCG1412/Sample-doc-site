@@ -1,12 +1,10 @@
 ---
-title: "How to request a Quillfern Pay access token"
+title: "How to request a xyz Pay access token"
 description: "Send your client ID and secret to POST /v1/oauth/token with the client_credentials grant. The token expires after 3600 seconds."
 schema: HowTo
 ---
 
-# How to request a Quillfern Pay access token
-
-## Quick answer
+# How to request a xyz Pay access token
 
 Send your client ID and secret to POST /v1/oauth/token with the client_credentials grant. The token expires after 3600 seconds.
 
@@ -15,7 +13,7 @@ Request an access token from your server by using the client credentials grant.
 **Endpoint:** `POST /v1/oauth/token`. Send the client ID and secret with HTTP Basic authentication.
 
 ```bash
-curl https://sandbox.api.quillfernpay.example/v1/oauth/token \
+curl https://sandbox.api.xyzpay.example/v1/oauth/token \
   -u "client_id:client_secret" \
   -d "grant_type=client_credentials" \
   -d "scope=payments.write payments.read"

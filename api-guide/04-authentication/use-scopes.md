@@ -1,12 +1,10 @@
 ---
-title: "Quillfern Pay API scopes explained"
+title: "xyz Pay API scopes explained"
 description: "Scopes limit what an access token can do. Request only the scopes your integration needs. A missing scope returns 403."
 schema: WebPage
 ---
 
-# Quillfern Pay API scopes explained
-
-## Quick answer
+# xyz Pay API scopes explained
 
 Scopes limit what an access token can do. Request only the scopes your integration needs. A missing scope returns 403.
 

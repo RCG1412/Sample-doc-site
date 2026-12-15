@@ -1,12 +1,10 @@
 ---
-title: "How to list billers in the Quillfern Pay API"
+title: "How to list billers in the xyz Pay API"
 description: "Send GET /v1/billers?category=electricity or gas to list billers available for your account's region."
 schema: HowTo
 ---
 
-# How to list billers in the Quillfern Pay API
-
-## Quick answer
+# How to list billers in the xyz Pay API
 
 Send GET /v1/billers?category=electricity or gas to list billers available for your account's region.
 
@@ -20,8 +18,8 @@ Returns the billers available for a category.
 
 The list depends on the region of your account. The response is `200 OK`.
 
-## Frequently asked questions
+# Frequently asked questions
 
-### Why is a biller missing from the list?
+## Why is a biller missing from the list?
 
 The biller may not serve your account's region. Check the category, and contact support if a biller you need is missing.

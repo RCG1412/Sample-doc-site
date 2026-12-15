@@ -1,10 +1,10 @@
 ---
-title: "Error handling patterns for the Quillfern Pay API"
+title: "Error handling patterns for the xyz Pay API"
 description: "Retry 429 and 500 with the same idempotency key, don't retry 402 or 422 automatically, and read the current state after a 409."
 schema: HowTo
 ---
 
-# Error handling patterns for the Quillfern Pay API
+# Error handling patterns for the xyz Pay API
 
 ## Quick answer
 

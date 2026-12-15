@@ -1,14 +1,13 @@
 ---
-title: "Quillfern Pay API bill payment endpoints"
-description: "List billers, look up bills, and pay electricity and gas bills with the Quillfern Pay API."
+title: "xyz Pay API bill payment endpoints"
+description: "List billers, look up bills, and pay electricity and gas bills with the xyz Pay API."
 schema: CollectionPage
 ---
 
-# Quillfern Pay API bill payment endpoints
+# xyz Pay API bill payment endpoints
 
-## Quick answer
 
-List billers, look up bills, and pay electricity and gas bills with the Quillfern Pay API.
+List billers, look up bills, and pay electricity and gas bills with the xyz Pay API.
 
 Use these endpoints in order: list billers, look up the bill, then pay it.
 

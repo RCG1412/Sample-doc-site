@@ -1,14 +1,12 @@
 ---
-title: "How pagination works in the Quillfern Pay API"
+title: "How pagination works in the xyz Pay API"
 description: "List endpoints return 50 items by default and up to 100 with the limit parameter. Use next_cursor with starting_after to get the next page."
 schema: WebPage
 ---
 
-# How pagination works in the Quillfern Pay API
+# How pagination works in the xyz Pay API
 
-## Quick answer
-
-List endpoints return 50 items by default and up to 100 with the limit parameter. Use next_cursor with starting_after to get the next page.
+List endpoints return 50 items by default and up to 100 with the limit parameter. Use `next_cursor` with `starting_after` to get the next page.
 
 List endpoints return up to 50 items per page by default. Use the `limit` parameter to request up to 100 items.
 
@@ -17,12 +15,12 @@ Each list response includes a `has_more` flag and a `next_cursor` value when mor
 ## Example
 
 ```bash
-curl "https://sandbox.api.quillfernpay.example/v1/payments?limit=20&starting_after=pay_7Qd82kLx" \
+curl "https://sandbox.api.xyzpay.example/v1/payments?limit=20&starting_after=pay_7Qd82kLx" \
   -H "Authorization: Bearer $ACCESS_TOKEN"
 ```
 
-## Frequently asked questions
+# Frequently asked questions
 
-### What if has_more is false but I expect more results?
+## What if `has_more` is false but I expect more results?
 
 Check your filters. The list returns only the items that match your query parameters.

@@ -1,14 +1,12 @@
 ---
-title: "How to set up a Quillfern Pay webhook endpoint"
-description: "Configure an HTTPS webhook endpoint in the Dashboard to receive payment and bill events from Quillfern Pay."
+title: "How to set up a xyz Pay webhook endpoint"
+description: "Configure an HTTPS webhook endpoint in the Dashboard to receive payment and bill events from xyz Pay."
 schema: HowTo
 ---
 
-# How to set up a Quillfern Pay webhook endpoint
+# How to set up a xyz Pay webhook endpoint
 
-## Quick answer
-
-Configure an HTTPS webhook endpoint in the Dashboard to receive payment and bill events from Quillfern Pay.
+Configure an HTTPS webhook endpoint in the Dashboard to receive payment and bill events from xyz Pay.
 
 Webhooks notify your server when events occur, so your system can react without polling.
 

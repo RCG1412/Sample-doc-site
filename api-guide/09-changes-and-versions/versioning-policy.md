@@ -1,10 +1,10 @@
 ---
-title: "Quillfern Pay API versioning policy"
+title: "xyz Pay API versioning policy"
 description: "The version appears in the URL, such as /v1. Adding optional fields and event types doesn't require a new version. Removing or renaming fields does."
 schema: WebPage
 ---
 
-# Quillfern Pay API versioning policy
+# xyz Pay API versioning policy
 
 ## Quick answer
 

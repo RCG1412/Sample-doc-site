@@ -1,14 +1,14 @@
 ---
-title: "Quillfern Pay webhook event types"
-description: "Quillfern Pay sends events for successful, failed, and refunded payments, QR code payments and expirations, and bill payments."
+title: "xyz Pay webhook event types"
+description: "xyz Pay sends events for successful, failed, and refunded payments, QR code payments and expirations, and bill payments."
 schema: WebPage
 ---
 
-# Quillfern Pay webhook event types
+# xyz Pay webhook event types
 
 ## Quick answer
 
-Quillfern Pay sends events for successful, failed, and refunded payments, QR code payments and expirations, and bill payments.
+xyz Pay sends events for successful, failed, and refunded payments, QR code payments and expirations, and bill payments.
 
 | Event | Sent when |
 |---|---|

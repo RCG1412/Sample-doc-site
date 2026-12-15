@@ -1,10 +1,10 @@
 ---
-title: "Quillfern Pay API TLS and secret requirements"
+title: "xyz Pay API TLS and secret requirements"
 description: "Requests over plain HTTP are rejected. Keep client and webhook secrets on your server only."
 schema: WebPage
 ---
 
-# Quillfern Pay API TLS and secret requirements
+# xyz Pay API TLS and secret requirements
 
 ## Quick answer
 

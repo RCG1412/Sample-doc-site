@@ -1,12 +1,10 @@
 ---
-title: "How to verify a UPI ID with the Quillfern Pay API"
+title: "How to verify a UPI ID with the xyz Pay API"
 description: "Send GET /v1/upi/ids/{upi_id}/verify to confirm a UPI ID is active and return the account holder's name before you pay."
 schema: HowTo
 ---
 
-# How to verify a UPI ID with the Quillfern Pay API
-
-## Quick answer
+# How to verify a UPI ID with the xyz Pay API
 
 Send GET /v1/upi/ids/{upi_id}/verify to confirm a UPI ID is active and return the account holder's name before you pay.
 

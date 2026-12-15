@@ -1,18 +1,16 @@
 ---
-title: "How to create a Quillfern Pay account"
-description: "Create a Quillfern Pay account by entering your mobile number, verifying the code we send, and setting a four-digit passcode. You must be 18 or older."
+title: "How to create a xyz Pay account"
+description: "Create a xyz Pay account by entering your mobile number, verifying the code we send, and setting a four-digit passcode. You must be 18 or older."
 schema: HowTo
 ---
 
-# How to create a Quillfern Pay account
+# How to create a xyz Pay account
 
-## Quick answer
-
-Create a Quillfern Pay account by entering your mobile number, verifying the code we send, and setting a four-digit passcode. You must be 18 or older.
+Create a xyz Pay account by entering your mobile number, verifying the code we send, and setting a four-digit passcode. You must be 18 or older.
 
 ## Frequently asked questions
 
-### Who can create a Quillfern Pay account?
+### Who can create a xyz Pay account?
 
 You must be 18 or older to create an account.
 

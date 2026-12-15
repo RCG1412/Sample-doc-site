@@ -1,19 +1,17 @@
 ---
-title: "How to make your first Quillfern Pay API call"
+title: "How to make your first xyz Pay API call"
 description: "Create a test payment with curl in the sandbox. A successful call returns 201 Created with the status set to succeeded."
 schema: HowTo
 ---
 
-# How to make your first Quillfern Pay API call
-
-## Quick answer
+# How to make your first xyz Pay API call
 
 Create a test payment with curl in the sandbox. A successful call returns 201 Created with the status set to succeeded.
 
 Send this request from your server to create a test payment in the sandbox.
 
 ```bash
-curl https://sandbox.api.quillfernpay.example/v1/payments \
+curl https://sandbox.api.xyzpay.example/v1/payments \
   -H "Authorization: Bearer $ACCESS_TOKEN" \
   -H "Idempotency-Key: 9b1d6c2e-41f0-4a77-8e0c-2f5a7c1d9e10" \
   -H "Content-Type: application/json" \

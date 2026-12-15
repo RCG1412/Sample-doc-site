@@ -1,12 +1,10 @@
 ---
-title: "How to rotate Quillfern Pay API credentials"
+title: "How to rotate xyz Pay API credentials"
 description: "Rotate client and webhook secrets from the Dashboard if you suspect exposure. Update your server first, because rotation takes effect immediately."
 schema: HowTo
 ---
 
-# How to rotate Quillfern Pay API credentials
-
-## Quick answer
+# How to rotate xyz Pay API credentials
 
 Rotate client and webhook secrets from the Dashboard if you suspect exposure. Update your server first, because rotation takes effect immediately.
 

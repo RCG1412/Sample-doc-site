@@ -1,14 +1,12 @@
 ---
-title: "Fix UPI payment problems in Quillfern Pay"
-description: "Fix UPI problems in Quillfern Pay, including a failed payment that was debited, a blocked UPI PIN, a UPI ID that isn't found, or UPI being unavailable."
+title: "Fix UPI payment problems in xyz Pay"
+description: "Fix UPI problems in xyz Pay, including a failed payment that was debited, a blocked UPI PIN, a UPI ID that isn't found, or UPI being unavailable."
 schema: FAQPage
 ---
 
-# Fix UPI payment problems in Quillfern Pay
+# Fix UPI payment problems in xyz Pay
 
-## Quick answer
-
-Fix UPI problems in Quillfern Pay, including a failed payment that was debited, a blocked UPI PIN, a UPI ID that isn't found, or UPI being unavailable.
+Fix UPI problems in xyz Pay, including a failed payment that was debited, a blocked UPI PIN, a UPI ID that isn't found, or UPI being unavailable.
 
 ## Frequently asked questions
 

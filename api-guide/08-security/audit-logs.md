@@ -1,10 +1,10 @@
 ---
-title: "Quillfern Pay API audit logs"
+title: "xyz Pay API audit logs"
 description: "The Dashboard logs every API call with the client, scope, and request ID for review."
 schema: WebPage
 ---
 
-# Quillfern Pay API audit logs
+# xyz Pay API audit logs
 
 ## Quick answer
 

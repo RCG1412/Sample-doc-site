@@ -1,16 +1,16 @@
 ---
-title: "How Quillfern Pay protects card data in the API"
-description: "Quillfern Pay collects card details in hosted fields and returns a token. Don't send raw card numbers or security codes to your server."
+title: "How xyz Pay protects card data in the API"
+description: "xyz Pay collects card details in hosted fields and returns a token. Don't send raw card numbers or security codes to your server."
 schema: WebPage
 ---
 
-# How Quillfern Pay protects card data in the API
+# How xyz Pay protects card data in the API
 
 ## Quick answer
 
-Quillfern Pay collects card details in hosted fields and returns a token. Don't send raw card numbers or security codes to your server.
+xyz Pay collects card details in hosted fields and returns a token. Don't send raw card numbers or security codes to your server.
 
-Quillfern Pay collects card details in hosted fields in your web or mobile app. The API returns a token that represents the card.
+xyz Pay collects card details in hosted fields in your web or mobile app. The API returns a token that represents the card.
 
 - Don't send raw card numbers or security codes to your server.
 - Don't store card numbers or security codes.

@@ -1,11 +1,9 @@
 ---
-title: "Manage wallets, cards, and bank accounts in Quillfern Pay"
-description: "Manage the cards, bank accounts, and wallets saved in Quillfern Pay. Edit, remove, or set a default payment method from the Payment methods screen."
+title: "Manage wallets, cards, and bank accounts in xyz Pay"
+description: "Manage the cards, bank accounts, and wallets saved in xyz Pay. Edit, remove, or set a default payment method from the Payment methods screen."
 schema: CollectionPage
 ---
 
-# Manage wallets, cards, and bank accounts in Quillfern Pay
+# Manage wallets, cards, and bank accounts in xyz Pay
 
-## Quick answer
-
-Manage the cards, bank accounts, and wallets saved in Quillfern Pay. Edit, remove, or set a default payment method from the Payment methods screen.
+Manage the cards, bank accounts, and wallets saved in xyz Pay. Edit, remove, or set a default payment method from the Payment methods screen.
