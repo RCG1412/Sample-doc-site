@@ -65,6 +65,10 @@ const config = {
   themeConfig: {
     navbar: {
       title: "xyz Pay",
+      logo: {
+        alt: "xyz Pay logo",
+        src: "img/logo.svg",
+      },
       items: [
         { type: "docSidebar", sidebarId: "userGuideSidebar", position: "left", label: "User guide" },
         { type: "docSidebar", sidebarId: "apiGuideSidebar", docsPluginId: "api-guide", position: "left", label: "API guide" },
